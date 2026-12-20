@@ -73,7 +73,7 @@
         </li>
         <li>
           <h3>It starts everything in order</h3>
-          <p>Home starts the model runtime and Docker Desktop, then the chat services. It shows that it is starting while that happens, and reports ready only after chat has actually answered.</p>
+          <p>Home starts the model runtime and Docker Desktop, then the chat services. It shows that it is starting while that happens, and checks whether the model generates tokens. Send a message to check that you can see a reply.</p>
         </li>
         <li>
           <h3>It refuses what it cannot prove</h3>
@@ -144,7 +144,7 @@
       <div class="boundary">
         <div>
           <h3>Stays on this PC</h3>
-          <p>The model, your prompts and answers, and the chat database. Setup does not finish until it has verified a Windows Firewall rule that blocks AFK AI's ports on your Wi-Fi and Ethernet adapters.</p>
+          <p>Local inference uses the model on this PC. Open WebUI uses a local account and can retain chats in Docker storage after uninstall. Web searches send queries to external services. During setup the runtime can listen on the network before the final firewall check. Use a trusted network. Setup does not finish until it has verified a Windows Firewall rule that blocks AFK AI's ports on your Wi-Fi and Ethernet adapters.</p>
         </div>
         <div>
           <h3>Uses the internet</h3>
@@ -187,7 +187,7 @@
       <a href="https://github.com/allusionsafk/afk-ai/issues">Report a problem</a>
       <a href="/.well-known/security.txt">Security</a>
     </nav>
-    <p class="maker">Built by <a href="https://allusions.pages.dev/">ALLUSIONS</a></p>
+    <p class="maker">Built by <a href="https://allusions.pages.dev/">ALLUSIONS</a> · <a href="https://www.linkedin.com/in/jidankhan/">Jidan Khan on LinkedIn</a></p>
   </div>
 </footer>
 </body>

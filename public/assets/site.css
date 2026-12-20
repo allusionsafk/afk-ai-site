@@ -491,3 +491,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offs
   .afk-page .maturity,.afk-page .keymark,.afk-page .btn,.afk-page .setup-figure,.afk-page .boundary-map{forced-color-adjust:auto}
   .maturity:before{border:1px solid currentColor}
 }
+
+/* Keep long installer hashes selectable on narrow screens. */
+code, pre, dd, .machine, .hash { overflow-wrap: anywhere; white-space: pre-wrap; }
+main :where(div, section, dl, p) { min-width: 0; overflow-wrap: anywhere; }

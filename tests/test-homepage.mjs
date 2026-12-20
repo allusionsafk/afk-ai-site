@@ -63,7 +63,7 @@ for (const figure of figures) {
 }
 check('captures of the unreleased interface say so next to the download version',
   /next build[\s\S]{0,200}0\.2\.0-rc1[\s\S]{0,200}(?:earlier|dark)/i.test(text));
-check('ready is described only as the result of chat answering', !/\bready\b/i.test(text.replace(/Ready"? only after chat has actually answered|reports ready only after chat has actually answered/gi, '')));
+check('generation is distinct from visible chat', text.includes('generates tokens') && !/chat has actually answered/i.test(text));
 check('no eyebrow label sits above the h1', !/<p\b[^>]*>[^<]*(?:<[^>]+>[^<]*)*<\/p>\s*<h1\b/i.test(source));
 
 console.log('Case H3 - accessibility and no-fabrication guardrails:');
