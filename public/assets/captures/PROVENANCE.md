@@ -2,7 +2,7 @@
 
 Every image in this folder is a screenshot of the real AFK AI Windows app, not a mock-up. Captures were taken on 24 September 2026 on the maker's Windows 11 laptop at 150% display scaling and converted to WebP: Setup at 1600 and 800 px wide, the two Home captures as 1080 and 800 px content crops, plus a portrait crop (`*-phone.webp`) of the part that carries the evidence, served to phone-width screens. Nothing inside the window was drawn or retouched; the only edits are crops.
 
-All three show the **next build's interface**: development build `37cbaed` on branch `claude/afk-ui-convergence-v1` (allusionsafk/afk-ai#26), not yet released. The current download, 0.2.0-rc1, runs the same setup checks and Home start in its earlier dark interface; the plain-word status labels shown here are new in the next build.
+All three show **development build `37cbaed`** on branch `claude/afk-ui-convergence-v1` (allusionsafk/afk-ai#26), which was never released itself. The same changes were carried into 0.2.0-rc2 (allusionsafk/afk-ai#27), with later changes to its colours and navigation, so these are not pictures of rc2. The current download, 0.2.0-rc1, runs the same setup checks and Home start in its earlier dark interface; the plain-word status labels shown here came after it.
 
 | File | State shown | How it was captured |
 | --- | --- | --- |

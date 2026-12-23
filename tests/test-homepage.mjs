@@ -47,7 +47,8 @@ console.log('Case H2 - maturity and evidence structure:');
 for (const maturity of ['shipping', 'beta', 'direction']) {
   check(`has a ${maturity} maturity section`, new RegExp(`<section\\b[^>]*data-maturity=["']${maturity}["']`, 'i').test(source));
 }
-check('the direction section says it is not shipped', /data-maturity=["']direction["'][\s\S]*?not shipped yet/i.test(source));
+check('the newer version is not presented as this page\'s download, and its untested parts are named',
+  /data-maturity=["']direction["'][\s\S]*?isn’t the download on this page[\s\S]*?hasn’t been tested/i.test(source));
 const figures = [...source.matchAll(/<figure\b[\s\S]*?<\/figure>/gi)].map((m) => m[0]);
 check('the page shows real app captures', figures.length >= 3, String(figures.length));
 for (const figure of figures) {
@@ -62,7 +63,7 @@ for (const figure of figures) {
   }
 }
 check('captures of the unreleased interface say so next to the download version',
-  /next build[\s\S]{0,200}0\.2\.0-rc1[\s\S]{0,200}(?:earlier|dark)/i.test(text));
+  /development build[\s\S]{0,200}0\.2\.0-rc1[\s\S]{0,200}(?:earlier|dark)/i.test(text));
 check('generation is distinct from visible chat', text.includes('generates tokens') && !/chat has actually answered/i.test(text));
 check('no eyebrow label sits above the h1', !/<p\b[^>]*>[^<]*(?:<[^>]+>[^<]*)*<\/p>\s*<h1\b/i.test(source));
 
