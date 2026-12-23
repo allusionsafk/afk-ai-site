@@ -462,7 +462,7 @@ h3 {
   text-wrap: pretty;
 }
 
-.limits strong {
+.limits li > strong:first-child {
   display: block;
   color: var(--ink);
   font-weight: 650;

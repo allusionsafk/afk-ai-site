@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AFK AI · local AI for Windows</title>
-  <meta name="description" content="AFK AI is a native Windows app that checks your PC, sets up a local model and opens chat on this machine. Beta 0.2.0-rc1 for Windows 11.">
-  <meta property="og:title" content="AFK AI · local AI for Windows">
-  <meta property="og:description" content="A native Windows app that checks your PC, sets up a local model and opens chat on this machine. Beta 0.2.0-rc1.">
+  <title>AFK AI · run a local AI chat model on your Windows PC</title>
+  <meta name="description" content="Chat with an AI model that runs on your own Windows 11 PC. AFK AI checks the hardware, sets up the model and opens the chat. Free beta, no account.">
+  <meta property="og:title" content="AFK AI · run a local AI chat model on your Windows PC">
+  <meta property="og:description" content="Chat with an AI model that runs on your own Windows 11 PC. AFK AI checks the hardware, sets up the model and opens the chat. Free beta 0.2.0-rc1.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://allusions.pages.dev/ai/">
   <meta property="og:image" content="https://allusions.pages.dev/ai/assets/og-image.png">
@@ -41,11 +41,11 @@
   <section class="intro" aria-labelledby="intro-title">
     <div class="wrap intro-grid">
       <div class="intro-copy">
-        <h1 id="intro-title">Local AI on Windows. Less plumbing.</h1>
-        <p class="lede">AFK AI is a native Windows app that checks your PC, sets up a local model and the services around it, and opens chat on this machine. When something is in the way, it tells you the one next step.</p>
+        <h1 id="intro-title">Run an AI model on your own Windows PC.</h1>
+        <p class="lede">AFK AI is a native Windows app that checks your PC, sets up a local model and opens a chat in your browser. If something is in the way, it tells you what to do next.</p>
         <div class="actions">
           <a class="button" href="/download">Download AFK AI for Windows</a>
-          <a class="quiet-link" href="#before-you-install">What to check first</a>
+          <a class="quiet-link" href="#before-you-install">Check that your PC can run it</a>
         </div>
         <p class="file">Beta <span class="machine">0.2.0-rc1</span> for Windows 11 · <span class="machine">AFKLocalAISetup-0.2.0-rc1-x64.exe</span></p>
       </div>
@@ -54,7 +54,7 @@
         <source media="(max-width: 39.99rem)" srcset="/assets/captures/afk-setup-phone.webp" width="760" height="678">
         <img src="/assets/captures/afk-setup-1600.webp" srcset="/assets/captures/afk-setup-800.webp 800w, /assets/captures/afk-setup-1600.webp 1600w" sizes="(min-width: 64rem) 56vw, 100vw" width="1600" height="792" alt="The AFK AI Setup window headed One step is needed: Windows, virtualization and WSL are ready, Docker is installed but not running, and the hardware check waits for setup. The primary button reads Start Docker Desktop." fetchpriority="high">
         </picture>
-        <figcaption>Setup checking a real PC before it downloads anything large, 24 Sep 2026. This is the next build (<span class="machine">37cbaed</span>), which still reports version 0.2.0-rc1; the 0.2.0-rc1 you can download today runs the same setup checks in its earlier dark interface.</figcaption>
+        <figcaption>Setup checking a real PC before it downloads anything large, 24 Sep 2026. This is the next build (<span class="machine">37cbaed</span>), which still calls itself 0.2.0-rc1. The 0.2.0-rc1 you can download today runs the same checks in an earlier, dark interface.</figcaption>
       </figure>
     </div>
   </section>
@@ -63,21 +63,21 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="how-title">What the app does for you</h2>
-        <p>AFK AI owns the parts that usually stop people: the prerequisites, the runtime, the start order and the recovery. You see one state and one next action.</p>
+        <p>Running a model at home usually means installing several programs and starting them in the right order. AFK AI does that part, and shows you one next step at a time.</p>
       </div>
 
       <ol class="steps">
         <li>
           <h3>It checks before it downloads</h3>
-          <p>Windows, virtualization, WSL, Docker and your hardware are checked first. If something is missing, Setup names it and offers the one action that fixes it, then checks again. Your answers and progress are kept.</p>
+          <p>Setup looks at Windows, virtualization, WSL, Docker and your hardware first. If something is missing, it names it, offers the fix and checks again. You don’t lose your place.</p>
         </li>
         <li>
           <h3>It starts everything in order</h3>
-          <p>Home starts the model runtime and Docker Desktop, then the chat services. It shows that it is starting while that happens, and checks whether the model generates tokens. Send a message to check that you can see a reply.</p>
+          <p>Home starts the model runtime and Docker Desktop, then the chat services, and checks that the model generates tokens. Send a message to make sure you can see a reply.</p>
         </li>
         <li>
-          <h3>It refuses what it cannot prove</h3>
-          <p>AFK AI only stops or changes containers it can prove it created. Anything else is left alone, and the reason is written in plain words.</p>
+          <h3>It leaves your other containers alone</h3>
+          <p>AFK AI stops or changes a container only if it can prove it created it. If something else is in the way, it says so in plain words and doesn’t touch it.</p>
         </li>
       </ol>
 
@@ -105,10 +105,10 @@
     <div class="wrap two-col">
       <h2 id="ships-title">In the current Beta</h2>
       <dl class="facts">
-        <div><dt>The model</dt><dd>Runs on your own PC through Ollama.</dd></div>
-        <div><dt>Chat</dt><dd>Open WebUI in your browser. The first account and its chat history stay in the local stack.</dd></div>
-        <div><dt>The app</dt><dd>Setup and repair, service status, machine information, model guidance and a diagnostics report designed to leave out chats, prompts, credentials, documents and file contents.</dd></div>
-        <div><dt>Account</dt><dd>None. No cloud account and no subscription.</dd></div>
+        <div><dt>The model</dt><dd>It runs on your own PC, through Ollama.</dd></div>
+        <div><dt>Chat</dt><dd>It opens in your browser, using Open WebUI. Your account and chat history are kept on this PC.</dd></div>
+        <div><dt>The app</dt><dd>It handles setup and repair, shows whether everything is running and suggests models. Its diagnostics report is designed to leave out chats, prompts, credentials, documents and file contents.</dd></div>
+        <div><dt>Account</dt><dd>You don’t need a cloud account or a subscription.</dd></div>
       </dl>
     </div>
   </section>
@@ -117,7 +117,7 @@
     <div class="wrap two-col">
       <div>
         <h2 id="before-title">Before you install</h2>
-        <p class="section-note">This is a Beta. These are the edges you are most likely to meet.</p>
+        <p class="section-note">This is a beta, so check these first.</p>
       </div>
       <div class="before-body">
         <dl class="facts">
@@ -139,16 +139,17 @@
     <div class="wrap two-col">
       <div>
         <h2 id="data-title">Where your data goes</h2>
-        <p class="section-note">Local-first is a boundary, not a promise that nothing ever touches the internet.</p>
+        <p class="section-note">The chat model runs here. Some other parts need the internet.</p>
       </div>
       <div class="boundary">
         <div>
           <h3>Stays on this PC</h3>
-          <p>Local inference uses the model on this PC. Open WebUI uses a local account and can retain chats in Docker storage after uninstall. Web searches send queries to external services. During setup the runtime can listen on the network before the final firewall check. Use a trusted network. Setup does not finish until it has verified a Windows Firewall rule that blocks AFK AI's ports on your Wi-Fi and Ethernet adapters.</p>
+          <p>Your messages go to the model on this PC. Chats are saved in Docker’s storage and can stay there after you uninstall AFK AI.</p>
+          <p>Use a network you trust during setup, because the runtime can listen on it until the last step. Setup doesn’t finish until it has verified a Windows Firewall rule that blocks AFK AI’s ports on your Wi-Fi and Ethernet adapters.</p>
         </div>
         <div>
           <h3>Uses the internet</h3>
-          <p>Setup, model downloads, updates, and web search when you turn it on.</p>
+          <p>Setup, model downloads and updates do. So does web search if you turn it on, and then your search queries go to outside services.</p>
         </div>
       </div>
     </div>
@@ -158,19 +159,19 @@
     <div class="wrap two-col">
       <div>
         <h2 id="next-title">Being worked on</h2>
-        <p class="section-note">Development direction, not shipped yet.</p>
+        <p class="section-note">These are plans, and they’re not shipped yet.</p>
       </div>
       <ul class="limits">
-        <li><strong>The warmer interface shown on this page.</strong> It is in the next build, not in 0.2.0-rc1.</li>
-        <li><strong>Clearer hardware guidance.</strong> Model choices that are easier to understand, without claiming a perfect fit for every PC.</li>
-        <li><strong>Earlier warnings.</strong> Restart and prerequisite needs raised before any long download begins.</li>
+        <li><strong>The warmer interface shown on this page.</strong> It comes with the next build. 0.2.0-rc1 doesn’t have it.</li>
+        <li><strong>Clearer hardware guidance.</strong> Model choices should be easier to understand.</li>
+        <li><strong>Earlier warnings.</strong> You should hear about restarts and missing parts before a long download begins.</li>
       </ul>
     </div>
   </section>
 
   <section class="final" aria-labelledby="final-title">
     <div class="wrap final-row">
-      <h2 id="final-title">Try the current build.</h2>
+      <h2 id="final-title">Try the beta.</h2>
       <div class="final-action">
         <a class="button" href="/download">Download AFK AI for Windows</a>
         <p>Beta <span class="machine">0.2.0-rc1</span> · <span class="machine">AFKLocalAISetup-0.2.0-rc1-x64.exe</span> · the download is checked against its published SHA-256 before it is served · MIT licensed</p>
