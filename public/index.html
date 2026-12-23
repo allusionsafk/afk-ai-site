@@ -54,7 +54,7 @@
         <source media="(max-width: 39.99rem)" srcset="/assets/captures/afk-setup-phone.webp" width="760" height="678">
         <img src="/assets/captures/afk-setup-1600.webp" srcset="/assets/captures/afk-setup-800.webp 800w, /assets/captures/afk-setup-1600.webp 1600w" sizes="(min-width: 64rem) 56vw, 100vw" width="1600" height="792" alt="The AFK AI Setup window headed One step is needed: Windows, virtualization and WSL are ready, Docker is installed but not running, and the hardware check waits for setup. The primary button reads Start Docker Desktop." fetchpriority="high">
         </picture>
-        <figcaption>Setup checking a real PC before it downloads anything large, 24 Sep 2026. This is the next build (<span class="machine">37cbaed</span>), which still calls itself 0.2.0-rc1. The 0.2.0-rc1 you can download today runs the same checks in an earlier, dark interface.</figcaption>
+        <figcaption>Setup checking a real PC before it downloads anything large, 24 Sep 2026. This is development build <span class="machine">37cbaed</span>. The 0.2.0-rc1 you can download here runs the same checks in an earlier, dark interface.</figcaption>
       </figure>
     </div>
   </section>
@@ -97,7 +97,7 @@
           <figcaption>The same start, stopped on purpose: an older development copy's containers were in the way, and AFK AI would not touch them.</figcaption>
         </figure>
       </div>
-      <p class="capture-note">Both from the next build (<span class="machine">37cbaed</span>) on the maker's own PC. <a href="/assets/captures/PROVENANCE.md">How these were captured</a></p>
+      <p class="capture-note">Both from development build <span class="machine">37cbaed</span> on the maker's own PC. <a href="/assets/captures/PROVENANCE.md">How these were captured</a></p>
     </div>
   </section>
 
@@ -117,7 +117,7 @@
     <div class="wrap two-col">
       <div>
         <h2 id="before-title">Before you install</h2>
-        <p class="section-note">This is a beta, so check these first.</p>
+        <p class="section-note">This is a beta, so check these first. The installer isn’t signed, so Windows may show a warning.</p>
       </div>
       <div class="before-body">
         <dl class="facts">
@@ -145,7 +145,7 @@
         <div>
           <h3>Stays on this PC</h3>
           <p>Your messages go to the model on this PC. Chats are saved in Docker’s storage and can stay there after you uninstall AFK AI.</p>
-          <p>Use a network you trust during setup, because the runtime can listen on it until the last step. Setup doesn’t finish until it has verified a Windows Firewall rule that blocks AFK AI’s ports on your Wi-Fi and Ethernet adapters.</p>
+          <p>Use a network you trust during setup, because in 0.2.0-rc1 the model runtime can listen on it until near the end. Setup doesn’t finish until it has verified a Windows Firewall rule that blocks AFK AI’s ports on your Wi-Fi and Ethernet adapters.</p>
         </div>
         <div>
           <h3>Uses the internet</h3>
@@ -158,13 +158,13 @@
   <section class="next" data-maturity="direction" aria-labelledby="next-title">
     <div class="wrap two-col">
       <div>
-        <h2 id="next-title">Being worked on</h2>
-        <p class="section-note">These are plans, and they’re not shipped yet.</p>
+        <h2 id="next-title">Newer test version</h2>
+        <p class="section-note">0.2.0-rc2 is <a href="https://github.com/allusionsafk/afk-ai/releases/tag/v0.2.0-rc2">on GitHub</a>. It isn’t the download on this page yet.</p>
       </div>
       <ul class="limits">
-        <li><strong>The warmer interface shown on this page.</strong> It comes with the next build. 0.2.0-rc1 doesn’t have it.</li>
-        <li><strong>Clearer hardware guidance.</strong> Model choices should be easier to understand.</li>
-        <li><strong>Earlier warnings.</strong> You should hear about restarts and missing parts before a long download begins.</li>
+        <li><strong>Network protection comes first.</strong> Setup applies the firewall rule before it starts any AFK AI service. If you decline it, setup stops.</li>
+        <li><strong>Chat can open inside the app.</strong> This is a preview, and you can still use your browser.</li>
+        <li><strong>What hasn’t been tested.</strong> We haven’t yet run its first setup, a model download or a first reply on a real PC with an NVIDIA card.</li>
       </ul>
     </div>
   </section>
